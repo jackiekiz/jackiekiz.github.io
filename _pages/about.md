@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a second-year PhD Student in Meteorology & Physical Oceanography at the University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science. I am advised by [Dr. Amy Clement](https://people.miami.edu/profile/b395dd6dac6f22cb1fefde66b8cef6f2), and my graduate research focuses on global climate variability and change using climate models. Recently, I have been studying observed trends in the North Atlantic and downstream European impacts that are not captured in models. I aim to better understand the roles of internal variability and external forcing in the large-scale circulation to improve confidence in future projections that are meaningful for communities.
+I am a second-year PhD Student in Meteorology & Physical Oceanography at the University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science. I am advised by [Dr. Amy Clement](https://people.miami.edu/profile/b395dd6dac6f22cb1fefde66b8cef6f2), and my graduate research focuses on climate variability and change using global climate models. I aim to better understand the roles of internal variability and external forcing in the large-scale circulation to improve our confidence in future regional climate projections that are meaningful for communities.
 
 I graduated from the Pennsylvania State University in Spring 2025, where I received a B.S. in Meteorology & Atmospheric Science with Honors, along with minors in Marine Science and Geography. I also spent a semester at the University of Southampton in England, studying and gaining observational experience in oceanography.
 
