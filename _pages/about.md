@@ -9,11 +9,12 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>MSC 209, Rosenstiel School of Earth, Atmospheric, and Earth Science</p>
+    <p>MSC 209</p>
+    <p>Rosenstiel School of Earth, Atmospheric, and Earth Science</p>
     <p>4600 Rickenbacker Causeway</p>
     <p>Miami, FL 33149</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -31,6 +32,6 @@ I am a second-year PhD Student in Meteorology & Physical Oceanography at the Uni
 
 I graduated from the Pennsylvania State University in Spring 2025, where I received a B.S. in Meteorology & Atmospheric Science with Honors, along with minors in Marine Science and Geography. I also spent a semester at the University of Southampton in England, studying and gaining observational experience in oceanography.
 
-I had the opportunity to intern with the NOAA Physical Sciences Laboratory through the NOAA Ernest F. Hollings Scholarship Program, where I studied the impact of ENSO on the California Current System with Dr. Dillon Amaya and Dr. Natalie Freeman, which contributed to an Undergraduate Honors Thesis. I also studied carbon capture implementation with Dr. Ken Davis through the Penn State NASA WISER Program, biogeochemical trends in the Chesapeake Bay with Dr. Ray Najjar and Dr. Maria Hermann in the Meteorology & Atmospheric Science Department, and carbon and energy budgets of a forest through an NSF REU program at Plymouth State University with Dr. Eric Kelsey. 
+I had the opportunity to intern with the NOAA Physical Sciences Laboratory through the NOAA Ernest F. Hollings Scholarship Program, where I studied the impact of ENSO on the California Current System with Dr. Dillon Amaya and Dr. Natalie Freeman, which contributed to an Undergraduate Honors Thesis. I also studied carbon capture implementation with Dr. Ken Davis through the Penn State NASA WISER Program, biogeochemical trends in the Chesapeake Bay with Dr. Ray Najjar and Dr. Maria Hermann at Penn State, and carbon and energy budgets of a forest through an NSF REU program at Plymouth State University with Dr. Eric Kelsey. 
 
 In my free time, I can be found reading, painting, traveling, spending time outdoors, and enjoying live music.
