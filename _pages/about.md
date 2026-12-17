@@ -9,8 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>MSC 209</p>
-    <p>Rosenstiel School of Earth, Atmospheric, and Earth Science</p>
+    <p>MSC 209, Rosenstiel School of Earth, Atmospheric, and Earth Science</p>
     <p>4600 Rickenbacker Causeway</p>
     <p>Miami, FL 33149</p>
 
