@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Attended the CLIVAR Broadening Earth System Research Across Scales with High-Resolution Modeling Workshop in Boulder, CO.
+Attended the NASA JPL/Caltech Summer School on Satellite Observations and Climate Models in Pasadena, CA.
